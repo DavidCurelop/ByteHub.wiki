@@ -1,31 +1,48 @@
-1. Guía de Estilo de Programación
-Este documento define el estándar de escritura de código para garantizar que el proyecto sea legible y mantenible por cualquier miembro del equipo.
+# Guía de Estilo de Programación
 
-Estándares Generales
-Lenguaje: El código (nombres de variables, funciones, clases) debe escribirse en Inglés. Los comentarios pueden ser en Español si facilitan la explicación de lógica compleja.
+Este documento define el estándar de escritura de código para garantizar
+que el proyecto sea legible y mantenible por cualquier miembro del equipo.
 
-Formato de Archivo: Usar codificación UTF-8.
+## Estándares Generales
 
-Indentación: Utilizar 4 espacios por nivel. No usar tabulaciones (Tabs).
+- **Lenguaje:**  
+  El código (nombres de variables, funciones, clases) debe escribirse en
+  Inglés. Los comentarios pueden ser en Español si facilitan la explicación
+  de lógica compleja.
 
-Longitud de Línea: Máximo 79 caracteres para código y 72 para bloques de texto/docstrings.
- 
-Nombramiento (Naming Conventions)
-Clases: PascalCase (ej. ProductCatalog, UserProfile).
+- **Formato de Archivo:**  
+  Usar codificación UTF-8.
 
-Funciones y Variables: snake_case (ej. calculate_total(), user_id).
+- **Indentación:**  
+  Utilizar 4 espacios por nivel. No usar tabulaciones (Tabs).
 
-Constantes: SCREAMING_SNAKE_CASE (ej. MAX_PAGINATION_LIMIT).
+- **Longitud de Línea:**  
+  Máximo 79 caracteres para código y 72 para bloques de texto/docstrings.
 
-Modelos de Django: Siempre en singular (ej. Product, no Products).
+## Nombramiento (Naming Conventions)
 
-Reglas de Git y Commits (Basado en CONTRIBUTING.md)
-Se debe seguir el estándar de Conventional Commits:
+- **Clases:**  
+  PascalCase  
+  Ej: `ProductCatalog`, `UserProfile`
 
-feat: Nueva funcionalidad.
+- **Funciones y Variables:**  
+  snake_case  
+  Ej: `calculate_total()`, `user_id`
 
-fix: Corrección de un error.
+- **Constantes:**  
+  SCREAMING_SNAKE_CASE  
+  Ej: `MAX_PAGINATION_LIMIT`
 
-docs: Cambios en documentación.
+- **Modelos de Django:**  
+  Siempre en singular  
+  Ej: `Product`, no `Products`
 
-refactor: Cambio de código que no corrige errores ni añade funciones.
+## Reglas de Git y Commits  
+*(Basado en CONTRIBUTING.md)*
+
+Se debe seguir el estándar de **Conventional Commits**:
+
+- `feat:` Nueva funcionalidad.
+- `fix:` Corrección de un error.
+- `docs:` Cambios en documentación.
+- `refactor:` Cambio de código que no corrige errores ni añade funciones.
