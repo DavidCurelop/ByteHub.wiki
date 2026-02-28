@@ -10,6 +10,9 @@ que el proyecto sea legible y mantenible por cualquier miembro del equipo.
   Inglés. Los comentarios pueden ser en Español si facilitan la explicación
   de lógica compleja.
 
+  La pagina debe poder ser visualizada tanto en inglés como en español, 
+  dependiendo del idioma del navegador.
+
 - **Formato de Archivo:**  
   Usar codificación UTF-8.
 
