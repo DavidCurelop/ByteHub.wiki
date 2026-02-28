@@ -3,6 +3,39 @@
 Estas reglas son obligatorias para mantener la **Clean Architecture**
 y el principio de responsabilidad única.
 
+# Reglas para la Internacionalización (i18n) en Software Limpio
+
+## Separación de Responsabilidades (No Hardcoding)
+
+Las vistas o plantillas HTML solo deben encargarse de la presentación
+visual, no de la lógica de decisión del idioma.
+
+Nunca debes "quemar" los textos ni usar múltiples condicionales
+(como `if/else`) en el código HTML para elegir qué palabra mostrar.
+
+## Principio DRY y Uso del Framework
+
+Evita duplicar archivos HTML o fragmentos de código para cada idioma.
+
+En su lugar, utiliza el sistema nativo del framework  
+(ej. `{% load i18n %}` y `{% trans "Texto" %}` en Django).
+
+Esto permite delegar la traducción a archivos centralizados
+(ej. `.po`), manteniendo el código limpio, fácil de mantener
+y altamente escalable.
+
+## Gestión del Estado (Protocolo Stateless)
+
+Dado que HTTP no tiene estado, el sistema no recordará el idioma
+elegido por el usuario al cambiar de página.
+
+Debes almacenar la preferencia de idioma en la **Sesión del usuario**
+o mediante una **cookie**.
+
+De esta forma, el middleware (como `LocaleMiddleware` en Django)
+intercepta la petición y asigna automáticamente la traducción
+correcta antes de renderizar la vista.
+
 ## Modelos (Capa de Datos)
 
 - **Lógica de Negocio:**  
