@@ -1,0 +1,31 @@
+1. Guía de Estilo de Programación
+Este documento define el estándar de escritura de código para garantizar que el proyecto sea legible y mantenible por cualquier miembro del equipo.
+
+Estándares Generales
+Lenguaje: El código (nombres de variables, funciones, clases) debe escribirse en Inglés. Los comentarios pueden ser en Español si facilitan la explicación de lógica compleja.
+
+Formato de Archivo: Usar codificación UTF-8.
+
+Indentación: Utilizar 4 espacios por nivel. No usar tabulaciones (Tabs).
+
+Longitud de Línea: Máximo 79 caracteres para código y 72 para bloques de texto/docstrings.
+ 
+Nombramiento (Naming Conventions)
+Clases: PascalCase (ej. ProductCatalog, UserProfile).
+
+Funciones y Variables: snake_case (ej. calculate_total(), user_id).
+
+Constantes: SCREAMING_SNAKE_CASE (ej. MAX_PAGINATION_LIMIT).
+
+Modelos de Django: Siempre en singular (ej. Product, no Products).
+
+Reglas de Git y Commits (Basado en CONTRIBUTING.md)
+Se debe seguir el estándar de Conventional Commits:
+
+feat: Nueva funcionalidad.
+
+fix: Corrección de un error.
+
+docs: Cambios en documentación.
+
+refactor: Cambio de código que no corrige errores ni añade funciones.
