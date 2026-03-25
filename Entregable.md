@@ -3,4 +3,5 @@
 
 ## Modelo verbal definitivo
 ## Diagrama de clases y diagrama de flujo
+- Diagrama de flujo: https://drive.google.com/file/d/17GtlYCiCdcGjDl3l-q__3Pc0jqZyc6AT/view?usp=sharing
 ## Diagrama de arquitectura
