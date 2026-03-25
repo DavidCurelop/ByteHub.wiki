@@ -7,3 +7,4 @@
 - Diagrama de clases(Descargar para revisar): https://drive.google.com/file/d/1fP8GHI2zdFRQl-8ZqWtn1mZcuh0beghT/view?usp=sharing
 
 ## Diagrama de arquitectura
+- Diagrama de arquitectura: https://drive.google.com/file/d/1_kDUn6y_ZGQOOnY9HpvdEtr0z8Z25zQj/view?usp=sharing
